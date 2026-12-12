@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --espresso: #5A3421;
+  --espresso-dark: #432516;
+  --warm-cream: #EFE3CE;
+  --light-beige: #F8F4EC;
+  --dark-text: #29231F;
+  --border-color: #D9CBB8;
+  --white: #FFFFFF;
+  --orange-accent: #C87936;
+}
+
+body {
+  background: var(--light-beige);
+  color: var(--dark-text);
+  font-family: var(--font-poppins), "Segoe UI", Arial, sans-serif;
+}
+
+.brand-button {
+  background: var(--espresso);
+  color: var(--warm-cream);
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.brand-button:hover {
+  background: var(--espresso-dark);
+}
+
+.brand-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.panel {
+  background: var(--white);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+}
+
+.brand-heading {
+  color: var(--espresso);
+}
+
+/* Custom subtle scrollbars for toolbar panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--light-beige);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--espresso);
+}
